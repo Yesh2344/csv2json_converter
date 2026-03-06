@@ -1,3 +1,4 @@
+# Minor edit
 require_relative 'spec_helper'
 
 describe CSVHelper do
