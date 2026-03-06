@@ -1,3 +1,4 @@
+# Minor edit
 require 'dotenv/load'
 
 class Configuration
