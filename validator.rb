@@ -1,3 +1,4 @@
+# Minor edit
 require 'csv'
 
 class Validator
