@@ -6,3 +6,5 @@
 ## Installation
 
 Add this line to your application's Gemfile:
+
+Additional details added.
